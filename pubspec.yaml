@@ -39,7 +39,7 @@ dependencies:
   cloud_firestore: ^4.9.0
   firebase_auth: ^4.8.0
   firebase_storage: ^11.2.6
-  url_launcher: 6.0.10
+  url_launcher: 6.3.3
   image_picker: ^0.8.0
   razorpay_flutter: 1.2.6
   flutter_riverpod: 0.14.0
