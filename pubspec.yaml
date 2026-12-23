@@ -41,7 +41,7 @@ dependencies:
   firebase_storage: ^11.2.6
   url_launcher: 6.0.10
   image_picker: ^0.8.0
-  razorpay_flutter: 1.2.6
+  razorpay_flutter: 1.4.7
   flutter_riverpod: 0.14.0
   file_picker: 4.6.1
   provider: ^6.0.0
